@@ -1,0 +1,159 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Blog Audiens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-shell">
+      <div class="header-wrap">
+        <img class="logo" src="https://www.figma.com/api/mcp/asset/cc846c0a-7f6a-4a06-91b9-9b9804219aa4" alt="Audiens">
+        <nav class="top-nav">
+          <a href="#">Nos offres</a>
+          <a href="#">Vos outils</a>
+          <a href="#">Nos ressources</a>
+          <a href="#">Qui sommes-nous ?</a>
+        </nav>
+        <div class="header-actions">
+          <a class="search-link" href="#"><img src="https://www.figma.com/api/mcp/asset/acdd67d8-b60f-4c43-83a0-7c9f94045d9f" alt="">Rechercher</a>
+          <a class="btn btn-dark" href="#">Espace Client</a>
+          <a class="btn btn-light" href="#">Nous contacter</a>
+          <button class="faciliti" aria-label="Accessibilite">â—</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="kicker">Nos ressources</p>
+        <h1>Le Blog Audiens</h1>
+        <p class="hero-text">Audiens est le partenaire de reference des industries culturelles et creatives. Notre difference ? Une connaissance fine de vos metiers, une vraie politique d'action sociale et solidaire et de multiples engagements en faveur de vos interets.</p>
+      </div>
+    </section>
+
+    <section class="filters container">
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-filter="all">Tous les contenus</button>
+        <button class="tab" data-filter="protection">Votre protection sociale</button>
+        <button class="tab" data-filter="wellbeing">Prendre soin de soi</button>
+        <button class="tab" data-filter="spotlight">Lumiere sur</button>
+        <button class="tab" data-filter="audiens">Audiens est la</button>
+      </div>
+      <label class="search-input">
+        <span>Rechercher une publication</span>
+        <img src="https://www.figma.com/api/mcp/asset/acdd67d8-b60f-4c43-83a0-7c9f94045d9f" alt="">
+      </label>
+    </section>
+
+    <section class="container spotlight">
+      <aside class="topics-card">
+        <h3>Filtrer</h3>
+        <div class="chips" id="chips">
+          <button type="button" data-filter="wellbeing">Prevention & sante</button>
+          <button type="button" data-filter="offers">Offres & services</button>
+          <button type="button" data-filter="studies">Etudes</button>
+          <button type="button" data-filter="innovation">Innovation & IA</button>
+          <button type="button" data-filter="events">Evenements & webinaires</button>
+          <button type="button" data-filter="regulation">Employeur & reglementation</button>
+          <button type="button" data-filter="support">Accompagnement client</button>
+          <button type="button" data-filter="rse">Engagements et RSE</button>
+        </div>
+        <a class="more-link" href="#">Voir plus (20)</a>
+      </aside>
+
+      <div class="main-column">
+        <div class="featured">
+          <h2>A la une</h2>
+          <div class="featured-grid" id="featuredGrid"></div>
+        </div>
+
+        <section class="recent">
+          <h2>Les plus recents</h2>
+          <div class="recent-grid" id="recentGrid"></div>
+          <div class="pagination" id="recentPagination">
+            <button type="button" class="pager-nav" aria-label="Page precedente">â€¹</button>
+            <button type="button" class="page-btn active" aria-current="page">1</button>
+            <button type="button" class="page-btn">2</button>
+            <button type="button" class="page-btn">3</button>
+            <button type="button" class="page-btn">4</button>
+            <span class="page-ellipsis" aria-hidden="true">â€¦</span>
+            <button type="button" class="page-btn">10</button>
+            <button type="button" class="pager-nav" aria-label="Page suivante">â€º</button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="themes-section">
+      <div class="container themes">
+        <div class="themes-head">
+          <h2>Toutes nos series thematiques</h2>
+          <a href="#" class="btn-pink">Voir toutes les thematiques</a>
+        </div>
+        <div class="themes-grid themes-slider" id="themesSlider">
+          <article class="card"><img src="../image1.jpg" alt=""><div class="card-body"><h4>Mediaville Media lance l'evenement de l'annee du digital</h4></div></article>
+          <article class="card"><img src="../image1.jpg" alt=""><div class="card-body"><h4>Mediaville Media lance l'evenement de l'annee du digital</h4></div></article>
+          <article class="card"><img src="../image1.jpg" alt=""><div class="card-body"><h4>Mediaville Media lance l'evenement de l'annee du digital</h4></div></article>
+          <article class="card"><img src="../image1.jpg" alt=""><div class="card-body"><h4>Mediaville Media lance l'evenement de l'annee du digital</h4></div></article>
+        </div>
+        <div class="themes-controls">
+          <div class="themes-arrows" id="themesArrows"></div>
+          <div class="themes-dots" id="themesDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-wrap">
+      <div class="container">
+        <div class="newsletter">
+          <img class="nl-illu" src="../img.png" alt="">
+          <div>
+            <h2>Abonnez-vous a notre newsletter</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi.</p>
+            <label class="nl-input">
+              <span>Adresse email</span>
+              <input type="email" value="dupont@gmail.com">
+            </label>
+            <button class="btn btn-light">Inscription</button>
+          </div>
+          <img class="nl-star" src="https://www.figma.com/api/mcp/asset/9b2c6334-8257-441a-bbaa-decec08ea826" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="partners">
+      <img src="https://www.figma.com/api/mcp/asset/f39e7aba-92fc-4c1a-92ed-041ae115fcac" alt="">
+      <img src="https://www.figma.com/api/mcp/asset/630faa26-f9ae-48f1-aa23-f8d227b6c561" alt="">
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="footer-logo" src="https://www.figma.com/api/mcp/asset/734f1d21-69b2-4d3e-a01d-2e6eb17346ce" alt="Audiens">
+        <p>Informations</p>
+        <p>74 rue Jean Bleuzen, 92170 Vanves</p>
+      </div>
+      <div><h5>A propos</h5><a href="#">Espace presse</a><a href="#">Appels d'offres</a><a href="#">Nos offres d'emploi</a><a href="#">Nous contacter</a></div>
+      <div><h5>Vos besoins</h5><a href="#">Prevention & sante</a><a href="#">Innovation & IA</a><a href="#">Etudes</a></div>
+      <div><h5>Offres et services</h5><a href="#">Garanties</a><a href="#">Accompagnement</a><a href="#">Conseils</a></div>
+      <div><h5>Ressources</h5><a href="#">Nos publications</a><a href="#">Nos etudes</a><a href="#">Actualites</a></div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
+
